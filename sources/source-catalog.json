@@ -1,0 +1,44 @@
+{
+  "format": "kristal.source-catalog/2.0.0",
+  "sources": [
+    {
+      "id": "source:charte-conversation-v01",
+      "title": "Charte universelle kOA v0.1 — proposition élaborée dans la conversation",
+      "kind": "conversation_editorial_proposal",
+      "locator": "derived/proposals/charte-universelle-v0.1.json",
+      "sha256": "4a4758678f636f15825682aa98b3bc2a89720fc5c864ee36c02998502313ed76"
+    },
+    {
+      "id": "source:bcc",
+      "title": "BCC",
+      "kind": "conceptual_reference",
+      "url": "https://www.isko.org/cyclo/bcc",
+      "locator": "https://www.isko.org/cyclo/bcc",
+      "role": "inspiration conceptuelle"
+    },
+    {
+      "id": "source:ocm",
+      "title": "OCM",
+      "kind": "conceptual_reference",
+      "url": "https://hraf.yale.edu/ocm/",
+      "locator": "https://hraf.yale.edu/ocm/",
+      "role": "couverture anthropologique"
+    },
+    {
+      "id": "source:unesco",
+      "title": "UNESCO Thesaurus",
+      "kind": "conceptual_reference",
+      "url": "https://vocabularies.unesco.org/",
+      "locator": "https://vocabularies.unesco.org/",
+      "role": "terminologie et alignement futur"
+    },
+    {
+      "id": "source:skos",
+      "title": "SKOS",
+      "kind": "conceptual_reference",
+      "url": "https://www.w3.org/TR/skos-reference/",
+      "locator": "https://www.w3.org/TR/skos-reference/",
+      "role": "interopérabilité future; aucun mapping exact affirmé"
+    }
+  ]
+}

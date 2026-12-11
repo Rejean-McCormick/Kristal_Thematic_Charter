@@ -1,0 +1,2 @@
+# Frontière sémantique
+Le Kristal possède, après admission, les concepts et leurs définitions, la navigation et les règles de classement. Les sources et localisateurs documentaires relèvent de la Médiathèque; les associations et statistiques d’une DB d’indexation du corpus. Le calendrier catholique conserve sa propre collection de thèmes pratique/abstrait et ses ancrages; aucun de ses identifiants n’est remplacé. La classification d’un passage ne prouve pas la vérité ou l’approbation de son contenu.

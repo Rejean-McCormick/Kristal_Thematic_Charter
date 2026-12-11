@@ -1,0 +1,1434 @@
+{
+  "format": "koa-charter-draft/0.1",
+  "id": "koa.charte.universelle",
+  "version": "0.1.0",
+  "status": "candidate_for_review",
+  "language": "fr",
+  "note": "Format de travail neutre, non conforme par assertion à un contrat Kristal natif. Identifiants locaux candidats à rattacher aux identités sémantiques Kristal. Hiérarchie de navigation, non ontologie formelle.",
+  "dimensions": [
+    {
+      "id": "D01",
+      "labels": {
+        "fr": "Le monde"
+      }
+    },
+    {
+      "id": "D02",
+      "labels": {
+        "fr": "La personne"
+      }
+    },
+    {
+      "id": "D03",
+      "labels": {
+        "fr": "La société"
+      }
+    },
+    {
+      "id": "D04",
+      "labels": {
+        "fr": "La transcendance"
+      }
+    }
+  ],
+  "domains": [
+    {
+      "id": "T01",
+      "dimension_id": "D01",
+      "labels": {
+        "fr": "Réalité"
+      },
+      "definitions": {
+        "fr": "Nature et organisation de ce qui existe, réellement ou dans un cadre déclaré."
+      },
+      "themes": [
+        {
+          "id": "T01.01",
+          "labels": {
+            "fr": "Existence"
+          },
+          "definitions": {
+            "fr": "Existence ou non-existence d'une entité ou d'un phénomène."
+          }
+        },
+        {
+          "id": "T01.02",
+          "labels": {
+            "fr": "Essence"
+          },
+          "definitions": {
+            "fr": "Nature constitutive et propriétés définitoires d'une chose."
+          }
+        },
+        {
+          "id": "T01.03",
+          "labels": {
+            "fr": "Matière"
+          },
+          "definitions": {
+            "fr": "Substance physique et ses états ou constituants."
+          }
+        },
+        {
+          "id": "T01.04",
+          "labels": {
+            "fr": "Esprit"
+          },
+          "definitions": {
+            "fr": "Nature du mental ou de l'immatériel, distincte de la seule expérience personnelle."
+          }
+        },
+        {
+          "id": "T01.05",
+          "labels": {
+            "fr": "Espace"
+          },
+          "definitions": {
+            "fr": "Étendue, position, distance et organisation spatiale."
+          }
+        },
+        {
+          "id": "T01.06",
+          "labels": {
+            "fr": "Causalité"
+          },
+          "definitions": {
+            "fr": "Causes, effets et mécanismes de production d'un phénomène."
+          }
+        },
+        {
+          "id": "T01.07",
+          "labels": {
+            "fr": "Ordre"
+          },
+          "definitions": {
+            "fr": "Structure, régularité et organisation des éléments d'un ensemble."
+          }
+        },
+        {
+          "id": "T01.08",
+          "labels": {
+            "fr": "Chaos"
+          },
+          "definitions": {
+            "fr": "Désordre, instabilité et imprévisibilité des systèmes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "dimension_id": "D01",
+      "labels": {
+        "fr": "Nature"
+      },
+      "definitions": {
+        "fr": "Milieu naturel, cosmos et phénomènes physiques ou écologiques."
+      },
+      "themes": [
+        {
+          "id": "T02.01",
+          "labels": {
+            "fr": "Univers"
+          },
+          "definitions": {
+            "fr": "Cosmos, mondes, astres et structure cosmique, y compris fictive."
+          }
+        },
+        {
+          "id": "T02.02",
+          "labels": {
+            "fr": "Terre"
+          },
+          "definitions": {
+            "fr": "Planète Terre, géographie physique, sols et reliefs."
+          }
+        },
+        {
+          "id": "T02.03",
+          "labels": {
+            "fr": "Éléments"
+          },
+          "definitions": {
+            "fr": "Eau, air, feu, minéraux et constituants naturels envisagés comme éléments du milieu."
+          }
+        },
+        {
+          "id": "T02.04",
+          "labels": {
+            "fr": "Animaux"
+          },
+          "definitions": {
+            "fr": "Espèces animales, comportements et relations avec les animaux."
+          }
+        },
+        {
+          "id": "T02.05",
+          "labels": {
+            "fr": "Végétaux"
+          },
+          "definitions": {
+            "fr": "Plantes, croissance végétale et diversité botanique."
+          }
+        },
+        {
+          "id": "T02.06",
+          "labels": {
+            "fr": "Environnement"
+          },
+          "definitions": {
+            "fr": "Écosystèmes, climat, interactions avec le milieu et protection de celui-ci."
+          }
+        },
+        {
+          "id": "T02.07",
+          "labels": {
+            "fr": "Ressources"
+          },
+          "definitions": {
+            "fr": "Disponibilité et usage des ressources naturelles."
+          }
+        },
+        {
+          "id": "T02.08",
+          "labels": {
+            "fr": "Phénomènes naturels"
+          },
+          "definitions": {
+            "fr": "Événements et processus physiques du milieu naturel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "dimension_id": "D01",
+      "labels": {
+        "fr": "Vie"
+      },
+      "definitions": {
+        "fr": "Existence biologique, fonctionnement des organismes et conditions corporelles."
+      },
+      "themes": [
+        {
+          "id": "T03.01",
+          "labels": {
+            "fr": "Naissance"
+          },
+          "definitions": {
+            "fr": "Venue au monde, reproduction et commencement de la vie d'un organisme."
+          }
+        },
+        {
+          "id": "T03.02",
+          "labels": {
+            "fr": "Corps"
+          },
+          "definitions": {
+            "fr": "Anatomie, physiologie et expérience corporelle."
+          }
+        },
+        {
+          "id": "T03.03",
+          "labels": {
+            "fr": "Santé"
+          },
+          "definitions": {
+            "fr": "État de santé, prévention, soins et maintien des fonctions vitales."
+          }
+        },
+        {
+          "id": "T03.04",
+          "labels": {
+            "fr": "Maladie"
+          },
+          "definitions": {
+            "fr": "Affections, pathologies, blessures et troubles du fonctionnement biologique."
+          }
+        },
+        {
+          "id": "T03.05",
+          "labels": {
+            "fr": "Alimentation"
+          },
+          "definitions": {
+            "fr": "Nourriture, nutrition et pratiques alimentaires."
+          }
+        },
+        {
+          "id": "T03.06",
+          "labels": {
+            "fr": "Sexualité"
+          },
+          "definitions": {
+            "fr": "Sexualité, fonctions sexuelles et pratiques sexuelles."
+          }
+        },
+        {
+          "id": "T03.07",
+          "labels": {
+            "fr": "Vieillissement"
+          },
+          "definitions": {
+            "fr": "Transformations liées à l'âge et sénescence."
+          }
+        },
+        {
+          "id": "T03.08",
+          "labels": {
+            "fr": "Mort"
+          },
+          "definitions": {
+            "fr": "Fin de la vie biologique, mortalité et décès."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "dimension_id": "D01",
+      "labels": {
+        "fr": "Temps et devenir"
+      },
+      "definitions": {
+        "fr": "Temporalité, évolution et transformations au cours du temps."
+      },
+      "themes": [
+        {
+          "id": "T04.01",
+          "labels": {
+            "fr": "Origine"
+          },
+          "definitions": {
+            "fr": "Commencement ou genèse d'une entité, d'un groupe ou d'un phénomène."
+          }
+        },
+        {
+          "id": "T04.02",
+          "labels": {
+            "fr": "Durée"
+          },
+          "definitions": {
+            "fr": "Longueur temporelle, mesure du temps et persistance."
+          }
+        },
+        {
+          "id": "T04.03",
+          "labels": {
+            "fr": "Passé"
+          },
+          "definitions": {
+            "fr": "États ou événements antérieurs considérés en tant que tels."
+          }
+        },
+        {
+          "id": "T04.04",
+          "labels": {
+            "fr": "Présent"
+          },
+          "definitions": {
+            "fr": "Moment actuel et expérience de l'immédiateté."
+          }
+        },
+        {
+          "id": "T04.05",
+          "labels": {
+            "fr": "Futur"
+          },
+          "definitions": {
+            "fr": "États à venir, anticipation et possibilités temporelles."
+          }
+        },
+        {
+          "id": "T04.06",
+          "labels": {
+            "fr": "Changement"
+          },
+          "definitions": {
+            "fr": "Transition d'un état à un autre, hors jugement de valeur implicite."
+          }
+        },
+        {
+          "id": "T04.07",
+          "labels": {
+            "fr": "Cycles"
+          },
+          "definitions": {
+            "fr": "Récurrences, périodicités et retours de phénomènes."
+          }
+        },
+        {
+          "id": "T04.08",
+          "labels": {
+            "fr": "Évolution"
+          },
+          "definitions": {
+            "fr": "Transformations cumulatives et développement de systèmes dans le temps."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "dimension_id": "D02",
+      "labels": {
+        "fr": "Identité"
+      },
+      "definitions": {
+        "fr": "Constitution, continuité et statut de la personne ou du sujet."
+      },
+      "themes": [
+        {
+          "id": "T05.01",
+          "labels": {
+            "fr": "Personne"
+          },
+          "definitions": {
+            "fr": "Statut de sujet personnel et conception de la personne."
+          }
+        },
+        {
+          "id": "T05.02",
+          "labels": {
+            "fr": "Âme"
+          },
+          "definitions": {
+            "fr": "Principe vital ou spirituel de la personne selon le cadre considéré."
+          }
+        },
+        {
+          "id": "T05.03",
+          "labels": {
+            "fr": "Conscience"
+          },
+          "definitions": {
+            "fr": "Expérience consciente, rapport à soi et conscience du monde."
+          }
+        },
+        {
+          "id": "T05.04",
+          "labels": {
+            "fr": "Individualité"
+          },
+          "definitions": {
+            "fr": "Singularité et distinction d'un individu parmi d'autres."
+          }
+        },
+        {
+          "id": "T05.05",
+          "labels": {
+            "fr": "Dignité"
+          },
+          "definitions": {
+            "fr": "Valeur ou statut inhérent attribué à une personne ou à un être."
+          }
+        },
+        {
+          "id": "T05.06",
+          "labels": {
+            "fr": "Personnalité"
+          },
+          "definitions": {
+            "fr": "Traits, dispositions et organisation psychologique d'un individu."
+          }
+        },
+        {
+          "id": "T05.07",
+          "labels": {
+            "fr": "Intériorité"
+          },
+          "definitions": {
+            "fr": "Vie intérieure, introspection et rapport intime à soi."
+          }
+        },
+        {
+          "id": "T05.08",
+          "labels": {
+            "fr": "Mémoire"
+          },
+          "definitions": {
+            "fr": "Rétention, rappel et perte des souvenirs."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "dimension_id": "D02",
+      "labels": {
+        "fr": "Affectivité"
+      },
+      "definitions": {
+        "fr": "Émotions, sentiments, motivations vécues et états affectifs."
+      },
+      "themes": [
+        {
+          "id": "T06.01",
+          "labels": {
+            "fr": "Amour"
+          },
+          "definitions": {
+            "fr": "Attachement, affection et expérience amoureuse ou charitable."
+          }
+        },
+        {
+          "id": "T06.02",
+          "labels": {
+            "fr": "Joie"
+          },
+          "definitions": {
+            "fr": "Expérience de satisfaction heureuse ou de réjouissance."
+          }
+        },
+        {
+          "id": "T06.03",
+          "labels": {
+            "fr": "Peur"
+          },
+          "definitions": {
+            "fr": "Crainte, anxiété et réponse affective à une menace."
+          }
+        },
+        {
+          "id": "T06.04",
+          "labels": {
+            "fr": "Colère"
+          },
+          "definitions": {
+            "fr": "Irritation, indignation et affects hostiles."
+          }
+        },
+        {
+          "id": "T06.05",
+          "labels": {
+            "fr": "Tristesse"
+          },
+          "definitions": {
+            "fr": "Chagrin, affliction et états affectifs douloureux liés à la perte."
+          }
+        },
+        {
+          "id": "T06.06",
+          "labels": {
+            "fr": "Désir"
+          },
+          "definitions": {
+            "fr": "Aspiration, envie et attraction vers un objet ou un état."
+          }
+        },
+        {
+          "id": "T06.07",
+          "labels": {
+            "fr": "Souffrance"
+          },
+          "definitions": {
+            "fr": "Expérience de douleur, de détresse ou d'épreuve."
+          }
+        },
+        {
+          "id": "T06.08",
+          "labels": {
+            "fr": "Plaisir"
+          },
+          "definitions": {
+            "fr": "Expérience agréable et gratification sensible ou psychique."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "dimension_id": "D02",
+      "labels": {
+        "fr": "Connaissance"
+      },
+      "definitions": {
+        "fr": "Acquisition, expression, validation et limites du savoir."
+      },
+      "themes": [
+        {
+          "id": "T07.01",
+          "labels": {
+            "fr": "Vérité"
+          },
+          "definitions": {
+            "fr": "Vérité, fausseté et critères de validité des énoncés."
+          }
+        },
+        {
+          "id": "T07.02",
+          "labels": {
+            "fr": "Raison"
+          },
+          "definitions": {
+            "fr": "Raisonnement, logique et justification rationnelle."
+          }
+        },
+        {
+          "id": "T07.03",
+          "labels": {
+            "fr": "Intelligence"
+          },
+          "definitions": {
+            "fr": "Facultés de compréhension, résolution de problèmes et capacités cognitives."
+          }
+        },
+        {
+          "id": "T07.04",
+          "labels": {
+            "fr": "Sagesse"
+          },
+          "definitions": {
+            "fr": "Discernement et savoir orientant le jugement ou la conduite."
+          }
+        },
+        {
+          "id": "T07.05",
+          "labels": {
+            "fr": "Ignorance"
+          },
+          "definitions": {
+            "fr": "Absence, insuffisance ou méconnaissance du savoir."
+          }
+        },
+        {
+          "id": "T07.06",
+          "labels": {
+            "fr": "Apprentissage"
+          },
+          "definitions": {
+            "fr": "Acquisition de connaissances, compétences ou habitudes."
+          }
+        },
+        {
+          "id": "T07.07",
+          "labels": {
+            "fr": "Perception"
+          },
+          "definitions": {
+            "fr": "Réception et interprétation des informations sensibles."
+          }
+        },
+        {
+          "id": "T07.08",
+          "labels": {
+            "fr": "Langage"
+          },
+          "definitions": {
+            "fr": "Signes, significations, communication verbale et systèmes linguistiques."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "dimension_id": "D02",
+      "labels": {
+        "fr": "Action et moralité"
+      },
+      "definitions": {
+        "fr": "Agentivité, décisions, comportements et évaluation éthique."
+      },
+      "themes": [
+        {
+          "id": "T08.01",
+          "labels": {
+            "fr": "Liberté"
+          },
+          "definitions": {
+            "fr": "Possibilité d'agir ou de choisir, autonomie et contraintes."
+          }
+        },
+        {
+          "id": "T08.02",
+          "labels": {
+            "fr": "Volonté"
+          },
+          "definitions": {
+            "fr": "Intention, détermination et faculté de vouloir."
+          }
+        },
+        {
+          "id": "T08.03",
+          "labels": {
+            "fr": "Choix"
+          },
+          "definitions": {
+            "fr": "Sélection entre possibilités, délibération et décision."
+          }
+        },
+        {
+          "id": "T08.04",
+          "labels": {
+            "fr": "Responsabilité"
+          },
+          "definitions": {
+            "fr": "Imputabilité, obligations liées aux actes et conséquences assumées."
+          }
+        },
+        {
+          "id": "T08.05",
+          "labels": {
+            "fr": "Bien"
+          },
+          "definitions": {
+            "fr": "Ce qui est présenté comme moralement bon ou souhaitable."
+          }
+        },
+        {
+          "id": "T08.06",
+          "labels": {
+            "fr": "Mal"
+          },
+          "definitions": {
+            "fr": "Ce qui est présenté comme moralement mauvais ou nuisible."
+          }
+        },
+        {
+          "id": "T08.07",
+          "labels": {
+            "fr": "Vertu"
+          },
+          "definitions": {
+            "fr": "Disposition durable jugée moralement excellente."
+          }
+        },
+        {
+          "id": "T08.08",
+          "labels": {
+            "fr": "Faute"
+          },
+          "definitions": {
+            "fr": "Transgression, erreur morale, culpabilité imputée et péché selon le cadre."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "dimension_id": "D03",
+      "labels": {
+        "fr": "Relations"
+      },
+      "definitions": {
+        "fr": "Liens interpersonnels et formes de vie collective."
+      },
+      "themes": [
+        {
+          "id": "T09.01",
+          "labels": {
+            "fr": "Famille"
+          },
+          "definitions": {
+            "fr": "Parenté, foyer et structures familiales."
+          }
+        },
+        {
+          "id": "T09.02",
+          "labels": {
+            "fr": "Couple"
+          },
+          "definitions": {
+            "fr": "Relation conjugale ou amoureuse envisagée comme lien interpersonnel."
+          }
+        },
+        {
+          "id": "T09.03",
+          "labels": {
+            "fr": "Parentalité"
+          },
+          "definitions": {
+            "fr": "Rôles parentaux, filiation, soin et éducation des enfants."
+          }
+        },
+        {
+          "id": "T09.04",
+          "labels": {
+            "fr": "Amitié"
+          },
+          "definitions": {
+            "fr": "Liens amicaux, confiance et fidélité entre amis."
+          }
+        },
+        {
+          "id": "T09.05",
+          "labels": {
+            "fr": "Fraternité"
+          },
+          "definitions": {
+            "fr": "Relations fraternelles et sentiment de communauté humaine."
+          }
+        },
+        {
+          "id": "T09.06",
+          "labels": {
+            "fr": "Communauté"
+          },
+          "definitions": {
+            "fr": "Appartenance collective, groupes sociaux et vie commune."
+          }
+        },
+        {
+          "id": "T09.07",
+          "labels": {
+            "fr": "Solidarité"
+          },
+          "definitions": {
+            "fr": "Entraide, soutien mutuel et assistance aux autres."
+          }
+        },
+        {
+          "id": "T09.08",
+          "labels": {
+            "fr": "Conflit"
+          },
+          "definitions": {
+            "fr": "Opposition d'intérêts ou différends entre personnes ou groupes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "dimension_id": "D03",
+      "labels": {
+        "fr": "Économie et travail"
+      },
+      "definitions": {
+        "fr": "Activités productives, distribution des ressources et conditions matérielles."
+      },
+      "themes": [
+        {
+          "id": "T10.01",
+          "labels": {
+            "fr": "Travail"
+          },
+          "definitions": {
+            "fr": "Activité professionnelle, labeur, métiers et conditions de travail."
+          }
+        },
+        {
+          "id": "T10.02",
+          "labels": {
+            "fr": "Richesse"
+          },
+          "definitions": {
+            "fr": "Abondance de biens, argent et accumulation économique."
+          }
+        },
+        {
+          "id": "T10.03",
+          "labels": {
+            "fr": "Pauvreté"
+          },
+          "definitions": {
+            "fr": "Privation matérielle, précarité et indigence."
+          }
+        },
+        {
+          "id": "T10.04",
+          "labels": {
+            "fr": "Propriété"
+          },
+          "definitions": {
+            "fr": "Possession, usage et droits sur les biens."
+          }
+        },
+        {
+          "id": "T10.05",
+          "labels": {
+            "fr": "Production"
+          },
+          "definitions": {
+            "fr": "Création de biens et services et organisation productive."
+          }
+        },
+        {
+          "id": "T10.06",
+          "labels": {
+            "fr": "Échange"
+          },
+          "definitions": {
+            "fr": "Commerce, transactions, troc et circulation économique."
+          }
+        },
+        {
+          "id": "T10.07",
+          "labels": {
+            "fr": "Consommation"
+          },
+          "definitions": {
+            "fr": "Acquisition et usage des biens et services."
+          }
+        },
+        {
+          "id": "T10.08",
+          "labels": {
+            "fr": "Partage"
+          },
+          "definitions": {
+            "fr": "Distribution, don et mise en commun des biens ou ressources."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "dimension_id": "D03",
+      "labels": {
+        "fr": "Organisation et justice"
+      },
+      "definitions": {
+        "fr": "Ordre politique et juridique, pouvoir et rapports collectifs."
+      },
+      "themes": [
+        {
+          "id": "T11.01",
+          "labels": {
+            "fr": "Pouvoir"
+          },
+          "definitions": {
+            "fr": "Capacité d'influencer, de contraindre ou de contrôler les autres ou un système social."
+          }
+        },
+        {
+          "id": "T11.02",
+          "labels": {
+            "fr": "Autorité"
+          },
+          "definitions": {
+            "fr": "Légitimité, commandement et reconnaissance d'un droit à diriger."
+          }
+        },
+        {
+          "id": "T11.03",
+          "labels": {
+            "fr": "Politique"
+          },
+          "definitions": {
+            "fr": "Gouvernement, action collective et organisation de la décision publique."
+          }
+        },
+        {
+          "id": "T11.04",
+          "labels": {
+            "fr": "Droit"
+          },
+          "definitions": {
+            "fr": "Règles juridiques, droits reconnus et institutions légales."
+          }
+        },
+        {
+          "id": "T11.05",
+          "labels": {
+            "fr": "Justice"
+          },
+          "definitions": {
+            "fr": "Équité, jugement, réparation et attribution de ce qui est dû."
+          }
+        },
+        {
+          "id": "T11.06",
+          "labels": {
+            "fr": "Égalité"
+          },
+          "definitions": {
+            "fr": "Égalité de statut, de traitement ou de conditions et inégalités."
+          }
+        },
+        {
+          "id": "T11.07",
+          "labels": {
+            "fr": "Guerre"
+          },
+          "definitions": {
+            "fr": "Conflits armés, combat organisé et leurs conséquences."
+          }
+        },
+        {
+          "id": "T11.08",
+          "labels": {
+            "fr": "Paix"
+          },
+          "definitions": {
+            "fr": "Absence ou résolution des hostilités et coexistence pacifique."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "dimension_id": "D03",
+      "labels": {
+        "fr": "Culture et civilisation"
+      },
+      "definitions": {
+        "fr": "Formes collectives de création, transmission et organisation culturelle."
+      },
+      "themes": [
+        {
+          "id": "T12.01",
+          "labels": {
+            "fr": "Histoire"
+          },
+          "definitions": {
+            "fr": "Événements et transformations historiques, réels ou internes à un récit."
+          }
+        },
+        {
+          "id": "T12.02",
+          "labels": {
+            "fr": "Tradition"
+          },
+          "definitions": {
+            "fr": "Transmission et continuité des coutumes, savoirs et pratiques."
+          }
+        },
+        {
+          "id": "T12.03",
+          "labels": {
+            "fr": "Éducation"
+          },
+          "definitions": {
+            "fr": "Organisation de la formation et transmission pédagogique."
+          }
+        },
+        {
+          "id": "T12.04",
+          "labels": {
+            "fr": "Arts"
+          },
+          "definitions": {
+            "fr": "Créations esthétiques, littérature, musique, images et formes artistiques."
+          }
+        },
+        {
+          "id": "T12.05",
+          "labels": {
+            "fr": "Techniques"
+          },
+          "definitions": {
+            "fr": "Outils, procédés, inventions et technologies, y compris fictives."
+          }
+        },
+        {
+          "id": "T12.06",
+          "labels": {
+            "fr": "Sciences"
+          },
+          "definitions": {
+            "fr": "Activités scientifiques, méthodes et institutions de recherche."
+          }
+        },
+        {
+          "id": "T12.07",
+          "labels": {
+            "fr": "Peuples"
+          },
+          "definitions": {
+            "fr": "Collectivités culturelles, ethnies, nations et populations."
+          }
+        },
+        {
+          "id": "T12.08",
+          "labels": {
+            "fr": "Institutions"
+          },
+          "definitions": {
+            "fr": "Structures sociales durables et règles organisant leur fonctionnement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "dimension_id": "D04",
+      "labels": {
+        "fr": "Divinité et sacré"
+      },
+      "definitions": {
+        "fr": "Conceptions de la divinité, du sacré et des réalités transcendantes."
+      },
+      "themes": [
+        {
+          "id": "T13.01",
+          "labels": {
+            "fr": "Dieu"
+          },
+          "definitions": {
+            "fr": "Concept de Dieu ou d'un principe divin suprême, selon le corpus."
+          }
+        },
+        {
+          "id": "T13.02",
+          "labels": {
+            "fr": "Divinités"
+          },
+          "definitions": {
+            "fr": "Figures divines, dieux et déesses considérés dans leur cadre culturel ou fictif."
+          }
+        },
+        {
+          "id": "T13.03",
+          "labels": {
+            "fr": "Sacré"
+          },
+          "definitions": {
+            "fr": "Caractère sacré, sainteté et distinction du profane."
+          }
+        },
+        {
+          "id": "T13.04",
+          "labels": {
+            "fr": "Création"
+          },
+          "definitions": {
+            "fr": "Production du monde ou de la vie attribuée à une puissance créatrice."
+          }
+        },
+        {
+          "id": "T13.05",
+          "labels": {
+            "fr": "Providence"
+          },
+          "definitions": {
+            "fr": "Gouvernement, soin ou orientation du monde par une puissance divine."
+          }
+        },
+        {
+          "id": "T13.06",
+          "labels": {
+            "fr": "Êtres spirituels"
+          },
+          "definitions": {
+            "fr": "Anges, esprits, démons et autres êtres définis par leur nature spirituelle."
+          }
+        },
+        {
+          "id": "T13.07",
+          "labels": {
+            "fr": "Infini"
+          },
+          "definitions": {
+            "fr": "Absence de limite, infinitude mathématique, métaphysique ou théologique."
+          }
+        },
+        {
+          "id": "T13.08",
+          "labels": {
+            "fr": "Éternité"
+          },
+          "definitions": {
+            "fr": "Existence sans fin ou hors du temps, selon le cadre."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "dimension_id": "D04",
+      "labels": {
+        "fr": "Croyances et révélation"
+      },
+      "definitions": {
+        "fr": "Adhésion, transmission et fondements des croyances, notamment religieuses."
+      },
+      "themes": [
+        {
+          "id": "T14.01",
+          "labels": {
+            "fr": "Foi"
+          },
+          "definitions": {
+            "fr": "Adhésion confiante ou croyance religieuse explicitement traitée."
+          }
+        },
+        {
+          "id": "T14.02",
+          "labels": {
+            "fr": "Doute"
+          },
+          "definitions": {
+            "fr": "Incertitude ou suspension de l'adhésion à une affirmation ou croyance."
+          }
+        },
+        {
+          "id": "T14.03",
+          "labels": {
+            "fr": "Révélation"
+          },
+          "definitions": {
+            "fr": "Communication de connaissances attribuée à une source divine ou transcendante."
+          }
+        },
+        {
+          "id": "T14.04",
+          "labels": {
+            "fr": "Écritures"
+          },
+          "definitions": {
+            "fr": "Textes tenus pour sacrés ou faisant autorité religieuse."
+          }
+        },
+        {
+          "id": "T14.05",
+          "labels": {
+            "fr": "Doctrine"
+          },
+          "definitions": {
+            "fr": "Ensemble organisé d'enseignements et de propositions doctrinales."
+          }
+        },
+        {
+          "id": "T14.06",
+          "labels": {
+            "fr": "Prophétie"
+          },
+          "definitions": {
+            "fr": "Annonce ou message attribué à une inspiration prophétique."
+          }
+        },
+        {
+          "id": "T14.07",
+          "labels": {
+            "fr": "Miracle"
+          },
+          "definitions": {
+            "fr": "Événement présenté comme extraordinaire par intervention surnaturelle."
+          }
+        },
+        {
+          "id": "T14.08",
+          "labels": {
+            "fr": "Incroyance"
+          },
+          "definitions": {
+            "fr": "Absence ou rejet d'une croyance, notamment religieuse."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "dimension_id": "D04",
+      "labels": {
+        "fr": "Pratiques spirituelles"
+      },
+      "definitions": {
+        "fr": "Gestes, disciplines et expériences de la vie religieuse ou spirituelle."
+      },
+      "themes": [
+        {
+          "id": "T15.01",
+          "labels": {
+            "fr": "Prière"
+          },
+          "definitions": {
+            "fr": "Invocation, louange, demande ou dialogue adressé à une réalité sacrée."
+          }
+        },
+        {
+          "id": "T15.02",
+          "labels": {
+            "fr": "Méditation"
+          },
+          "definitions": {
+            "fr": "Pratique contemplative, attention dirigée ou réflexion intérieure délibérée."
+          }
+        },
+        {
+          "id": "T15.03",
+          "labels": {
+            "fr": "Culte"
+          },
+          "definitions": {
+            "fr": "Actes d'adoration et pratiques collectives ou individuelles de vénération."
+          }
+        },
+        {
+          "id": "T15.04",
+          "labels": {
+            "fr": "Rites"
+          },
+          "definitions": {
+            "fr": "Gestes et cérémonies ritualisés, religieux ou spirituels dans ce domaine."
+          }
+        },
+        {
+          "id": "T15.05",
+          "labels": {
+            "fr": "Sacrements"
+          },
+          "definitions": {
+            "fr": "Rites identifiés comme sacrements par une tradition religieuse."
+          }
+        },
+        {
+          "id": "T15.06",
+          "labels": {
+            "fr": "Sacrifice"
+          },
+          "definitions": {
+            "fr": "Offrande ou renoncement présenté comme sacrifice religieux, spirituel ou personnel."
+          }
+        },
+        {
+          "id": "T15.07",
+          "labels": {
+            "fr": "Ascèse"
+          },
+          "definitions": {
+            "fr": "Discipline volontaire du corps, des désirs ou du mode de vie à finalité spirituelle."
+          }
+        },
+        {
+          "id": "T15.08",
+          "labels": {
+            "fr": "Mystique"
+          },
+          "definitions": {
+            "fr": "Expérience ou recherche d'union, de présence ou de connaissance transcendante."
+          }
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "dimension_id": "D04",
+      "labels": {
+        "fr": "Sens et destinée"
+      },
+      "definitions": {
+        "fr": "Orientation existentielle, finalités et transformations ultimes."
+      },
+      "themes": [
+        {
+          "id": "T16.01",
+          "labels": {
+            "fr": "Sens de la vie"
+          },
+          "definitions": {
+            "fr": "Signification et finalité de l'existence personnelle ou collective."
+          }
+        },
+        {
+          "id": "T16.02",
+          "labels": {
+            "fr": "Vocation"
+          },
+          "definitions": {
+            "fr": "Appel, mission ou orientation fondamentale d'une vie."
+          }
+        },
+        {
+          "id": "T16.03",
+          "labels": {
+            "fr": "Espérance"
+          },
+          "definitions": {
+            "fr": "Attente confiante d'un bien futur ou d'un accomplissement."
+          }
+        },
+        {
+          "id": "T16.04",
+          "labels": {
+            "fr": "Bonheur"
+          },
+          "definitions": {
+            "fr": "Accomplissement, épanouissement et conception de la vie heureuse."
+          }
+        },
+        {
+          "id": "T16.05",
+          "labels": {
+            "fr": "Pardon"
+          },
+          "definitions": {
+            "fr": "Remise d'une faute ou renoncement à la vengeance ou au ressentiment."
+          }
+        },
+        {
+          "id": "T16.06",
+          "labels": {
+            "fr": "Transformation"
+          },
+          "definitions": {
+            "fr": "Mutation profonde de l'identité, de la conduite ou de la condition existentielle."
+          }
+        },
+        {
+          "id": "T16.07",
+          "labels": {
+            "fr": "Salut"
+          },
+          "definitions": {
+            "fr": "Délivrance ou accomplissement ultime, au sens religieux ou existentiel explicite."
+          }
+        },
+        {
+          "id": "T16.08",
+          "labels": {
+            "fr": "Au-delà"
+          },
+          "definitions": {
+            "fr": "Existence ou état envisagé après la mort ou au-delà du monde présent."
+          }
+        }
+      ]
+    }
+  ],
+  "rules": [
+    "Indépendance des cultures, religions, langues et corpus.",
+    "Un concept conserve son identité lors d’une modification de libellé ou traduction. Ne jamais réutiliser un identifiant retiré.",
+    "Indexer un passage pertinent; ne pas indexer une simple occurrence lexicale. Plusieurs thèmes autorisés; aucun thème obligatoire si non pertinent.",
+    "Distinguer thème, valeur, état psychologique et prescription; les axes supplémentaires restent différés.",
+    "Ne pas confondre affirmation du narrateur, parole rapportée, interprétation et fait du monde réel.",
+    "Conserver le corpus, l’œuvre ou édition, le localisateur, la provenance et la version de charte de chaque association.",
+    "Les références externes ne sont pas des copies de documents; respecter les conditions d’accès.",
+    "La grille n’impose pas une ontologie religieuse ni le statut réel de ses objets.",
+    "Conserver les cas hors grille et les utiliser pour réviser la charte; ne pas forcer de classement.",
+    "Versionner les modifications; documenter les fusions, scissions et remplacements.",
+    "Une association thématique ne constitue pas en elle-même une affirmation factuelle, ni une approbation du thème."
+  ],
+  "annotation_minimum": [
+    "corpus_id",
+    "source_ref",
+    "passage_locator",
+    "theme_id",
+    "charter_version",
+    "justification",
+    "review_status"
+  ],
+  "deferred_fields": [
+    "voice",
+    "axiology",
+    "psychology",
+    "normativity",
+    "stance"
+  ],
+  "references": [
+    {
+      "name": "BCC",
+      "url": "https://www.isko.org/cyclo/bcc",
+      "role": "inspiration conceptuelle"
+    },
+    {
+      "name": "OCM",
+      "url": "https://hraf.yale.edu/ocm/",
+      "role": "couverture anthropologique"
+    },
+    {
+      "name": "UNESCO Thesaurus",
+      "url": "https://vocabularies.unesco.org/",
+      "role": "terminologie et alignement futur"
+    },
+    {
+      "name": "SKOS",
+      "url": "https://www.w3.org/TR/skos-reference/",
+      "role": "interopérabilité future; aucun mapping exact affirmé"
+    }
+  ],
+  "conditional_fields": {
+    "context_scope": "Obligatoire lorsque le corpus distingue plusieurs continuités, univers, cadres historiques ou perspectives; préciser le cadre de validité sans assimiler les assertions fictionnelles à des faits réels."
+  }
+}
